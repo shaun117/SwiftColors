@@ -9,7 +9,6 @@
 import Foundation
 
 public var SwiftColor = SwiftColors()
-var jjh = SwiftColor.acid_green
 
 public class SwiftColors{
     
@@ -18,7 +17,7 @@ public class SwiftColors{
     ///////////////////////////////
     ////COLORS....................
     ///////////////////////////////
-    public var acid_green = UIColor(red : 0.69, green : 0.75, blue : 0.10, alpha: 1.0)
+    public var acid_green: UIColor { UIColor(red : 0.69, green : 0.75, blue : 0.10, alpha: 1.0) }
     public var aero = UIColor(red : 0.49, green : 0.73, blue : 0.91, alpha: 1.0)
     public var aero_blue = UIColor(red : 0.79, green : 1.00, blue : 0.90, alpha: 1.0)
     public var african_violet = UIColor(red : 0.70, green : 0.52, blue : 0.75, alpha: 1.0)
