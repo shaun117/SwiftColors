@@ -1193,4 +1193,5 @@ public class SwiftColors{
     public var zaffre = UIColor(red : 0.00, green : 0.08, blue : 0.66, alpha: 1.0)
     public var zinnwaldite_brown = UIColor(red : 0.17, green : 0.09, blue : 0.03, alpha: 1.0)
     public var zomp = UIColor(red : 0.22, green : 0.65, blue : 0.56, alpha: 1.0)
+    public var rose_gold = UIColor(red : 0.72, green : 0.43, blue : 0.47, alpha: 1.0)
 }
